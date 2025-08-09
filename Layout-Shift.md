@@ -1,1 +1,0 @@
-Workshop Layout Shift over het ontwerpen en bouwen websites waarbij de layout niet verspringt bij het laden van content, inloop 9:00, start 9:30 (Krijn)
