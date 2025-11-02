@@ -15,6 +15,6 @@ Consistency: one of the most important takeaways keeping elements, spacing, and 
 
 **My Reflection**
 
-What stood out most to me was how Kalok connected consistency with emotion. A consistent design doesn’t just look organized — it feels reliable and calm. Combined with thoughtful motion, sound, and white space, it creates an experience that users can both enjoy and trust.
+What stood out most to me was how Kalok connected consistency with emotion. A consistent design doesn’t just look organized it feels reliable and calm. Combined with thoughtful motion, sound, and white space, it creates an experience that users can both enjoy and trust.
 
 This lecture made me realize that consistency is the invisible backbone of good design. It inspired me to pay more attention to how small design details, animations, and layout patterns can work together to form a cohesive, emotional experience across an entire website.
