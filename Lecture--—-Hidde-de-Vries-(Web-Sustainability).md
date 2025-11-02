@@ -21,4 +21,4 @@ His background in philosophy also made the talk deeper than just technical advic
 
 What stayed with me most was his idea of progress over perfection. It made sustainability feel achievable: even small actions like compressing media or simplifying components can have real value. I want to keep this mindset in my own projects to build not only accessible and beautiful websites, but also ones that are kind to the planet.
 
-[his blog](Lecture Reflection — Hidde de Vries (Web Sustainability))
+[his blog](https://hidde.blog/)
