@@ -20,3 +20,5 @@ This lecture made me much more aware of how my design and development choices af
 His background in philosophy also made the talk deeper than just technical advice. It felt like a reminder that as developers and designers, we have a moral responsibility to think about the impact of what we build, not just for users but for the environment too.
 
 What stayed with me most was his idea of progress over perfection. It made sustainability feel achievable: even small actions like compressing media or simplifying components can have real value. I want to keep this mindset in my own projects to build not only accessible and beautiful websites, but also ones that are kind to the planet.
+
+[his blog](Lecture Reflection — Hidde de Vries (Web Sustainability))
