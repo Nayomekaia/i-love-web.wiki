@@ -1,4 +1,3 @@
-# Lecture — Tolga Doganer (Funda)
 
 _This week we had the pleasure of hearing from Tolga Doganer, a front-end developer at Funda who also studied the same programme we’re doing (AD Frontend Design & Development). His journey from student to professional is both relatable and motivating, especially since he once stood where we are now._
 
