@@ -1,5 +1,5 @@
 _This lecture was given by Hidde de Vries, a Dutch front-end developer, accessibility specialist, and advocate for sustainable digital design. He has worked with organizations such as the W3C and the Web Accessibility Initiative (WAI), and has been actively involved in developing the Web Sustainability Guidelines._
-_Hidde also has a background in philosophy, which influences the way he thinks about ethics and responsibility in tech — something that really came through in his talk._
+_Hidde also has a background in philosophy, which influences the way he thinks about ethics and responsibility in tech something that really came through in his talk._
 
 **What I Learned**
 
