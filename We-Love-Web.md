@@ -4,11 +4,11 @@
 
 Each lecture focuses on different topics that are essential for becoming a strong developer or designer, such as:
 
-• building an effective and professional portfolio
-• accessibility and semantic HTML as a foundation for every project
-• understanding the job market and how to apply strategically
-• visual design, CSS structure, animation, and interaction
-• collaboration, workflow, and how to work within a development team
+* building an effective and professional portfolio
+* accessibility and semantic HTML as a foundation for every project
+* understanding the job market and how to apply strategically
+* visual design, CSS structure, animation, and interaction
+* collaboration, workflow, and how to work within a development team
 
 What makes "We Love Web" valuable is that we don’t just learn technical skills. The speakers show how to think as a professional: how to present your work confidently, how to communicate with clients or a team, and how to grow from student to junior developer.
 
